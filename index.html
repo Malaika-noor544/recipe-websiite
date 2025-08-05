@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delicious Recipes</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #121212;
+      color: #f9f9f9;
+      line-height: 1.6;
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem 1rem;
+      background-color: #1f1f1f;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+      animation: fadeDown 1s ease-in-out;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      color: #ccc;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 2rem;
+    }
+
+    h2 {
+      margin-top: 3rem;
+      border-bottom: 2px solid #444;
+      padding-bottom: 0.5rem;
+      color: #ffb347;
+      animation: fadeRight 1s ease-in-out;
+    }
+
+    .recipes {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 2rem;
+      margin-top: 1rem;
+    }
+
+    .card {
+      background-color: #1e1e1e;
+      border-radius: 12px;
+      padding: 1rem;
+      transition: transform 0.3s, box-shadow 0.3s;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      animation: fadeUp 1.2s ease-in-out;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: #ffd700;
+    }
+
+    .ingredients, .steps {
+      margin-top: 0.5rem;
+      font-size: 0.95rem;
+    }
+
+    .ingredients ul, .steps ol {
+      margin-left: 1.2rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: #aaa;
+      font-size: 0.9rem;
+    }
+
+    @keyframes fadeDown {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeRight {
+      from { opacity: 0; transform: translateX(-20px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Delicious Recipes</h1>
+    <p>Your kitchen guide to Desi and Fast Food recipes</p>
+  </header>
+
+  <div class="container">
+    <h2>Desi Recipes</h2>
+    <div class="recipes">
+      <div class="card">
+        <h3>Chicken Biryani</h3>
+        <div class="ingredients">
+          <strong>Ingredients:</strong>
+          <ul>
+            <li>Chicken, Rice, Yogurt</li>
+            <li>Onions, Tomatoes, Spices</li>
+          </ul>
+        </div>
+        <div class="steps">
+          <strong>Steps:</strong>
+          <ol>
+            <li>Marinate chicken with spices and yogurt</li>
+            <li>Cook rice separately</li>
+            <li>Layer rice and chicken, steam for 20 min</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Daal Tarka</h3>
+        <div class="ingredients">
+          <strong>Ingredients:</strong>
+          <ul>
+            <li>Masoor Daal, Onion, Garlic</li>
+            <li>Red chili, Zeera, Ghee</li>
+          </ul>
+        </div>
+        <div class="steps">
+          <strong>Steps:</strong>
+          <ol>
+            <li>Boil lentils until soft</li>
+            <li>Prepare tarka with garlic and chili</li>
+            <li>Add tarka to lentils and simmer</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <h2>Fast Food Recipes</h2>
+    <div class="recipes">
+      <div class="card">
+        <h3>Creamy Pasta</h3>
+        <div class="ingredients">
+          <strong>Ingredients:</strong>
+          <ul>
+            <li>Pasta, Cream, Cheese</li>
+            <li>Garlic, Oregano, Chicken</li>
+          </ul>
+        </div>
+        <div class="steps">
+          <strong>Steps:</strong>
+          <ol>
+            <li>Boil pasta, sauté chicken with garlic</li>
+            <li>Add cream and cheese</li>
+            <li>Mix everything and serve hot</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Zinger Burger</h3>
+        <div class="ingredients">
+          <strong>Ingredients:</strong>
+          <ul>
+            <li>Chicken breast, Buns</li>
+            <li>Breadcrumbs, Mayo, Lettuce</li>
+          </ul>
+        </div>
+        <div class="steps">
+          <strong>Steps:</strong>
+          <ol>
+            <li>Marinate and deep fry chicken</li>
+            <li>Assemble burger with sauce and veggies</li>
+            <li>Toast and serve</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 Delicious Recipes | All Rights Reserved.
+  </footer>
+
+</body>
+</html>
